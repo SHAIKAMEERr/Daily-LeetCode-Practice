@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0043-multiply-strings) |
 | [0096-unique-binary-search-trees](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0096-unique-binary-search-trees) |
 | [0233-number-of-digit-one](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0233-number-of-digit-one) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0012-integer-to-roman) |
+| [0043-multiply-strings](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0043-multiply-strings) |
 | [0087-scramble-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0087-scramble-string) |
 | [0940-distinct-subsequences-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0043-multiply-strings) |
 | [0566-reshape-the-matrix](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0566-reshape-the-matrix) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
