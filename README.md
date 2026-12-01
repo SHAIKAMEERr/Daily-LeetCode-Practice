@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+| [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [0941-valid-mountain-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0941-valid-mountain-array) |
 | [1223-dice-roll-simulation](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1223-dice-roll-simulation) |
+| [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -339,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1201-ugly-number-iii) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
