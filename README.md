@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
+| [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
