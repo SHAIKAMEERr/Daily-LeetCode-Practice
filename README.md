@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2295-replace-elements-in-an-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2402-meeting-rooms-iii) |
 | [2747-count-zero-request-servers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2747-count-zero-request-servers) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
 | [2256-minimum-average-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2402-meeting-rooms-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2402-meeting-rooms-iii) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0566-reshape-the-matrix) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2402-meeting-rooms-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2402-meeting-rooms-iii) |
 | [3360-stone-removal-game](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
