@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2402-meeting-rooms-iii) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2747-count-zero-request-servers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2747-count-zero-request-servers) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2402-meeting-rooms-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2402-meeting-rooms-iii) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3934-smallest-unique-subarray](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2402-meeting-rooms-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2402-meeting-rooms-iii) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -345,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3946-maximum-number-of-items-from-sale-i) |
