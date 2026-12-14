@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1223-dice-roll-simulation](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1223-dice-roll-simulation) |
 | [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
 | [0940-distinct-subsequences-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1223-dice-roll-simulation](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1223-dice-roll-simulation) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1444-number-of-ways-of-cutting-a-pizza](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1444-number-of-ways-of-cutting-a-pizza) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0566-reshape-the-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1444-number-of-ways-of-cutting-a-pizza](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1444-number-of-ways-of-cutting-a-pizza) |
 | [1572-matrix-diagonal-sum](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1572-matrix-diagonal-sum) |
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
