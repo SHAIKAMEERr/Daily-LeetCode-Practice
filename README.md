@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0087-scramble-string) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0848-shifting-letters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [0940-distinct-subsequences-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
 | [0526-beautiful-arrangement](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0526-beautiful-arrangement) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1223-dice-roll-simulation](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1223-dice-roll-simulation) |
