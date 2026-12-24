@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
 | [1201-ugly-number-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1201-ugly-number-iii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0672-bulb-switcher-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0100-same-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0526-beautiful-arrangement) |
+| [0672-bulb-switcher-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
 ## Bitmask
 |  |
