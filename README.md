@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0096-unique-binary-search-trees) |
 | [0233-number-of-digit-one](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
@@ -536,4 +537,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
