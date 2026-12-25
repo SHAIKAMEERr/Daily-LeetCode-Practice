@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3360-stone-removal-game](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 | [3312-sorted-gcd-pair-queries](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3364-minimum-positive-sum-subarray) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -302,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1992-find-all-groups-of-farmland) |
+| [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 ## Union-Find
 |  |
 | ------- |
@@ -311,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2076-process-restricted-friend-requests) |
+| [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 ## Matrix
 |  |
 | ------- |
@@ -490,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
+| [3235-check-if-the-rectangle-corner-is-reachable](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/3235-check-if-the-rectangle-corner-is-reachable) |
 ## Topological Sort
 |  |
 | ------- |
