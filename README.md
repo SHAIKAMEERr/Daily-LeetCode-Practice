@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
+| [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [0907-sum-of-subarray-minimums](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0941-valid-mountain-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0941-valid-mountain-array) |
+| [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1223-dice-roll-simulation](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1223-dice-roll-simulation) |
 | [1266-minimum-time-visiting-all-points](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1266-minimum-time-visiting-all-points) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
@@ -478,10 +481,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 ## Combinatorics
 |  |
 | ------- |
@@ -555,4 +560,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0319-bulb-switcher) |
+## Counting Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
