@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [0907-sum-of-subarray-minimums](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0941-valid-mountain-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0941-valid-mountain-array) |
+| [0994-rotting-oranges](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0994-rotting-oranges) |
 | [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1223-dice-roll-simulation](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1223-dice-roll-simulation) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0672-bulb-switcher-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0672-bulb-switcher-ii) |
+| [0994-rotting-oranges](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0566-reshape-the-matrix) |
+| [0994-rotting-oranges](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0994-rotting-oranges) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1444-number-of-ways-of-cutting-a-pizza](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1444-number-of-ways-of-cutting-a-pizza) |
