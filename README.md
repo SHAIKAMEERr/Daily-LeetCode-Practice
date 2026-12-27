@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0848-shifting-letters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [0940-distinct-subsequences-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
+| [0944-delete-columns-to-make-sorted](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0944-delete-columns-to-make-sorted) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [0907-sum-of-subarray-minimums](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0907-sum-of-subarray-minimums) |
 | [0941-valid-mountain-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0941-valid-mountain-array) |
+| [0944-delete-columns-to-make-sorted](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0944-delete-columns-to-make-sorted) |
 | [0994-rotting-oranges](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0994-rotting-oranges) |
 | [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
 | [1202-smallest-string-with-swaps](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
@@ -570,4 +572,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
