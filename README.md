@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2104-sum-of-subarray-ranges) |
+| [2241-design-an-atm-machine](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2241-design-an-atm-machine) |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2245-maximum-trailing-zeros-in-a-cornered-path) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2256-minimum-average-difference) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0605-can-place-flowers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2241-design-an-atm-machine](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2241-design-an-atm-machine) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0211-design-add-and-search-words-data-structure](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0211-design-add-and-search-words-data-structure) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
+| [2241-design-an-atm-machine](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2241-design-an-atm-machine) |
 ## Data Stream
 |  |
 | ------- |
