@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0485-max-consecutive-ones) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -244,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [1201-ugly-number-iii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1631-path-with-minimum-effort) |
@@ -256,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1122-relative-sort-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1122-relative-sort-array) |
