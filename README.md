@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
+| [0299-bulls-and-cows](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0299-bulls-and-cows) |
 | [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0805-split-array-with-same-average](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0805-split-array-with-same-average) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0043-multiply-strings) |
 | [0087-scramble-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0087-scramble-string) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0299-bulls-and-cows](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0299-bulls-and-cows) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0848-shifting-letters](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0848-shifting-letters) |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0299-bulls-and-cows](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0299-bulls-and-cows) |
 | [1267-count-servers-that-communicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/2085-count-common-words-with-one-occurrence) |
