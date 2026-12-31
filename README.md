@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
 | [0299-bulls-and-cows](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0299-bulls-and-cows) |
 | [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0087-scramble-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0087-scramble-string) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0242-valid-anagram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0299-bulls-and-cows) |
 | [0567-permutation-in-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
