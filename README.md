@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0002-add-two-numbers) |
+| [0146-lru-cache](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0146-lru-cache) |
 ## Math
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0049-group-anagrams) |
+| [0146-lru-cache](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0264-ugly-number-ii) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0146-lru-cache) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0211-design-add-and-search-words-data-structure) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
@@ -619,4 +622,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0278-first-bad-version) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/SHAIKAMEERr/Daily-LeetCode-Practice/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
